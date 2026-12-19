@@ -17,20 +17,6 @@ Foodie's Corner is a simple restaurant website created using HTML5. It provides 
 ## 🛠️ Technologies Used
 - HTML5
 
-## 📂 Project Structure
-```text
-restaurant-website-html/
-│
-├── index.html
-├── README.md
-│
-└── images/
-    ├── restaurant.jpg
-    ├── pizza.jpg
-    ├── burger.jpg
-    └── pasta.jpg
-```
-
 ## 📚 What I Learned
 - HTML document structure
 - Semantic HTML tags
