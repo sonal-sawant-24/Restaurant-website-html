@@ -3,6 +3,12 @@
 ## 📌 About the Project
 Foodie's Corner is a simple restaurant website created using HTML5. It provides information about the restaurant, food menu, gallery, opening hours, table reservations, and contact details.
 
+## 🌐 Live Demo
+
+Check out my live restaurant website:
+
+[Foodie's Corner – Restaurant Website](https://sonal-sawant-24.github.io/Restaurant-website-html/)
+
 ## 🚀 Features
 - Home page
 - About Us section
